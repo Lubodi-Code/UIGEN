@@ -1,0 +1,71 @@
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e5]:
+      - heading "React Component Generator" [level=1] [ref=e7]
+      - generic [ref=e9]:
+        - generic [ref=e15]:
+          - generic [ref=e52]:
+            - generic [ref=e55]: Create a pricing card component with a title, price, list of features, and a call-to-action button.
+            - img [ref=e58]
+          - generic [ref=e61]:
+            - img [ref=e64]
+            - generic [ref=e69]:
+              - generic [ref=e70]:
+                - img [ref=e71]
+                - generic [ref=e74]: Created
+                - generic [ref=e75]: App.jsx
+              - separator [ref=e76]
+              - generic [ref=e77]:
+                - img [ref=e78]
+                - generic [ref=e81]: Created
+                - generic [ref=e82]: PricingCard.jsx
+              - separator [ref=e83]
+              - generic [ref=e84]:
+                - paragraph [ref=e85]:
+                  - text: Done! Created a reusable
+                  - code [ref=e541]: PricingCard
+                  - text: "component with:"
+                - list [ref=e92]:
+                  - listitem [ref=e93]: Title, price, and period display
+                  - listitem [ref=e94]: Feature list with checkmark icons
+                  - listitem [ref=e95]: Customizable CTA button with click handler
+                  - listitem [ref=e96]: Clean styling with Tailwind CSS
+                - paragraph [ref=e97]: The App.jsx shows an example usage with a "Professional" plan.
+        - generic [ref=e23]:
+          - textbox "Describe the React component you want to create..." [ref=e24]
+          - button [disabled] [ref=e25]:
+            - img [ref=e26]
+    - separator [ref=e29]
+    - generic [ref=e31]:
+      - generic [ref=e32]:
+        - tablist [ref=e34]:
+          - tab "Preview" [active] [selected] [ref=e35]
+          - tab "Code" [ref=e36]
+        - generic [ref=e37]:
+          - button "Sign In" [ref=e38]
+          - button "Sign Up" [ref=e39]
+      - iframe [ref=e543]:
+        - generic [ref=f6e4]:
+          - heading "Professional" [level=2] [ref=f6e5]
+          - generic [ref=f6e6]: $29/month
+          - list [ref=f6e7]:
+            - listitem [ref=f6e8]:
+              - img [ref=f6e9]
+              - generic [ref=f6e11]: Up to 100 projects
+            - listitem [ref=f6e12]:
+              - img [ref=f6e13]
+              - generic [ref=f6e15]: Advanced analytics
+            - listitem [ref=f6e16]:
+              - img [ref=f6e17]
+              - generic [ref=f6e19]: Priority support
+            - listitem [ref=f6e20]:
+              - img [ref=f6e21]
+              - generic [ref=f6e23]: Custom integrations
+            - listitem [ref=f6e24]:
+              - img [ref=f6e25]
+              - generic [ref=f6e27]: API access
+          - button "Get Started" [ref=f6e28] [cursor=pointer]
+  - alert [ref=e51]
+  - generic [ref=e334]:
+    - alert
+    - alert

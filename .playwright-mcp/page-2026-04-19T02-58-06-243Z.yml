@@ -1,0 +1,141 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e5]:
+      - heading "React Component Generator" [level=1] [ref=e7]
+      - generic [ref=e9]:
+        - generic [ref=e15]:
+          - generic [ref=e52]:
+            - generic [ref=e55]: Create a pricing card component with a title, price, list of features, and a call-to-action button.
+            - img [ref=e58]
+          - generic [ref=e61]:
+            - img [ref=e64]
+            - generic [ref=e69]:
+              - generic [ref=e70]:
+                - img [ref=e71]
+                - generic [ref=e74]: Created
+                - generic [ref=e75]: App.jsx
+              - separator [ref=e76]
+              - generic [ref=e77]:
+                - img [ref=e78]
+                - generic [ref=e81]: Created
+                - generic [ref=e82]: PricingCard.jsx
+              - separator [ref=e83]
+              - generic [ref=e84]:
+                - paragraph [ref=e85]:
+                  - text: Done! Created a reusable
+                  - code [ref=e335]: PricingCard
+                  - text: "component with:"
+                - list [ref=e92]:
+                  - listitem [ref=e93]: Title, price, and period display
+                  - listitem [ref=e94]: Feature list with checkmark icons
+                  - listitem [ref=e95]: Customizable CTA button with click handler
+                  - listitem [ref=e96]: Clean styling with Tailwind CSS
+                - paragraph [ref=e97]: The App.jsx shows an example usage with a "Professional" plan.
+        - generic [ref=e23]:
+          - textbox "Describe the React component you want to create..." [ref=e24]
+          - button [disabled] [ref=e25]:
+            - img [ref=e26]
+    - separator [ref=e29]
+    - generic [ref=e31]:
+      - generic [ref=e32]:
+        - tablist [ref=e34]:
+          - tab "Preview" [ref=e35]
+          - tab "Code" [selected] [ref=e36]
+        - generic [ref=e37]:
+          - button "Sign In" [ref=e38]
+          - button "Sign Up" [ref=e39]
+      - generic [ref=e99]:
+        - generic [ref=e105]:
+          - generic [ref=e106]:
+            - generic [ref=e107] [cursor=pointer]:
+              - img [ref=e108]
+              - img [ref=e110]
+              - generic [ref=e112]: components
+            - generic [ref=e115] [cursor=pointer]:
+              - img [ref=e116]
+              - generic [ref=e121]: PricingCard.jsx
+          - generic [ref=e123] [cursor=pointer]:
+            - img [ref=e124]
+            - generic [ref=e129]: App.jsx
+        - separator [ref=e130]
+        - code [ref=e135]:
+          - generic [ref=e136]:
+            - generic [ref=e138]:
+              - generic [ref=e336]:
+                - generic [ref=e337] [cursor=pointer]: 
+                - generic [ref=e338]: "1"
+              - generic [ref=e143]: "2"
+              - generic [ref=e340]: "3"
+              - generic [ref=e342]: "4"
+              - generic [ref=e344]: "5"
+              - generic [ref=e346]: "6"
+              - generic [ref=e158]: "7"
+              - generic [ref=e347]:
+                - generic [ref=e348] [cursor=pointer]: 
+                - generic [ref=e349]: "8"
+              - generic [ref=e350]:
+                - generic [ref=e351] [cursor=pointer]: 
+                - generic [ref=e352]: "9"
+              - generic [ref=e353]:
+                - generic [ref=e354] [cursor=pointer]: 
+                - generic [ref=e355]: "10"
+              - generic [ref=e167]: "11"
+              - generic [ref=e169]: "12"
+              - generic [ref=e171]: "13"
+              - generic [ref=e173]: "14"
+              - generic [ref=e356]:
+                - generic [ref=e357] [cursor=pointer]: 
+                - generic [ref=e358]: "15"
+              - generic [ref=e177]: "16"
+              - generic [ref=e179]: "17"
+              - generic [ref=e181]: "18"
+              - generic [ref=e183]: "19"
+              - generic [ref=e185]: "20"
+              - generic [ref=e362]:
+                - generic [ref=e363] [cursor=pointer]: 
+                - generic [ref=e364]: "21"
+              - generic [ref=e365]:
+                - generic [ref=e366] [cursor=pointer]: 
+                - generic [ref=e367]: "22"
+              - generic [ref=e368]:
+                - generic [ref=e369] [cursor=pointer]: 
+                - generic [ref=e370]: "23"
+              - generic [ref=e371]:
+                - generic [ref=e372] [cursor=pointer]: 
+                - generic [ref=e373]: "24"
+              - generic [ref=e375]: "25"
+              - generic [ref=e378]: "26"
+            - generic [ref=e285]:
+              - generic [ref=e483]: "export default function PricingCard({"
+              - generic [ref=e485]: title,
+              - generic [ref=e487]: price,
+              - generic [ref=e489]: period = '',
+              - generic [ref=e491]: features = [],
+              - generic [ref=e493]: buttonText = 'Get Started',
+              - generic [ref=e495]: "onButtonClick = () => {},"
+              - generic [ref=e497]: "}) {"
+              - generic [ref=e499]: return (
+              - generic [ref=e501]: <div className="bg-white rounded-lg shadow-lg p-8 w-full
+              - generic [ref=e503]: "{/* Title */}"
+              - generic [ref=e505]: "<h2 className=\"text-2xl font-bold text-gray-900 mb-2\">{title}</"
+              - generic [ref=e508]: "{/* Price */}"
+              - generic [ref=e510]: <div className="mb-6">
+              - generic [ref=e512]: "<span className=\"text-5xl font-bold text-gray-900\">{price}</"
+              - generic [ref=e514]: "<span className=\"text-gray-600 ml-2\">{period}</span>"
+              - generic [ref=e516]: </div>
+              - generic [ref=e519]: "{/* Features List */}"
+              - generic [ref=e521]: max-w-sm">
+              - generic [ref=e523]: h2>
+              - generic [ref=e525]: span>
+              - generic [ref=e527]: <ul className="space-y-4 mb-8">
+              - generic [ref=e529]: "{features.map((feature, index) => ("
+              - generic [ref=e531]: "<li key={index} className=\"flex items-start\">"
+              - generic [ref=e533]: <svg
+              - generic [ref=e535]: className="w-5 h-5 text-green-500 mr-3 flex-shrink-0
+              - generic [ref=e537]: mt-0.5"
+              - generic [ref=e539]: fill="currentColor"
+            - textbox "Editor content" [ref=e333]: "> {buttonText} </button> </div> ); }"
+  - alert [ref=e51]
+  - generic [ref=e334]:
+    - alert
+    - alert
